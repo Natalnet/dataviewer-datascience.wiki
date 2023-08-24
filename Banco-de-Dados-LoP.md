@@ -1,1 +1,1 @@
-Documentação do Banco de Dados LoP
+Documentação das tabelas do LoP usadas para o DataViewer 
