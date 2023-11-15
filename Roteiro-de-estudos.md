@@ -19,3 +19,7 @@ Leituras
 Cursos
 
 [Khanacademy - Introdução a SQL: Consulta e gerenciamento de dados](https://pt.khanacademy.org/computing/computer-programming/sql)
+
+# Referências 
+
+- [Documentação Oficial do Prisma](https://www.prisma.io/docs/getting-started/setup-prisma/start-from-scratch)
