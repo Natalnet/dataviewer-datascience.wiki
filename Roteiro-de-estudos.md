@@ -12,6 +12,7 @@ Vídeos
 [Demonstrações introdutórias sobre Prisma](https://youtu.be/bl2hDCdlhQ0)
 
 Leituras
+
 [Teste inicial com Prisma e NodeJS](https://github.com/orivaldosantana/teste_prisma_nodejs#teste-com-prisma-nodejs) 
 [Guia de início rápido da documentação oficial do Prisma](https://www.prisma.io/docs/getting-started/quickstart) 
 
