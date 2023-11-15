@@ -4,11 +4,17 @@ Este roteiro apresenta os principais assuntos a serem estudados para colaboraç�
 ## Banco de Dados 
 
 Códigos
+
 [Teste inicial com Prisma e NodeJS](https://github.com/orivaldosantana/teste_prisma_nodejs) 
 
 Vídeos
+
 [Demonstrações introdutórias sobre Prisma](https://youtu.be/bl2hDCdlhQ0)
 
 Leituras
 [Teste inicial com Prisma e NodeJS](https://github.com/orivaldosantana/teste_prisma_nodejs#teste-com-prisma-nodejs) 
 [Guia de início rápido da documentação oficial do Prisma](https://www.prisma.io/docs/getting-started/quickstart) 
+
+Cursos
+
+[Khanacademy - Introdução a SQL: Consulta e gerenciamento de dados](https://pt.khanacademy.org/computing/computer-programming/sql)
