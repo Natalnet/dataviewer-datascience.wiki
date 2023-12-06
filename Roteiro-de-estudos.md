@@ -20,6 +20,11 @@ Cursos
 
 [Khanacademy - Introdução a SQL: Consulta e gerenciamento de dados](https://pt.khanacademy.org/computing/computer-programming/sql)
 
+## Manipulação de Dados 
+
+Pandas 
+- [Pandas para iniciantes: Aprenda a manipular dados - Python](https://www.udemy.com/course/pandas-para-iniciantes-aprenda-a-manipular-dados-python)
+
 # Referências 
 
 - [Documentação Oficial do Prisma](https://www.prisma.io/docs/getting-started/setup-prisma/start-from-scratch)
