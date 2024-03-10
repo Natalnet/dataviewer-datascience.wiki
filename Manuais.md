@@ -1,4 +1,4 @@
-# Ambiente Virtuais em Python 
+# Ambientes Virtuais em Python 
 
 Um ambiente virtual em Python é uma ferramenta que permite criar e manter ambientes Python isolados para diferentes projetos. Isso significa que você pode ter diferentes versões de pacotes e dependências instaladas em cada ambiente virtual, evitando, conflitos entre projetos.
 
