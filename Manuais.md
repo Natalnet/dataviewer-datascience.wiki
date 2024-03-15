@@ -7,10 +7,10 @@ Livros:
   * Mais apropriado para que já tem um pouco de experiência em programação.  
 
 Cursos: 
-* Curso Python, do Canal do YouTube Curso em Vídeo,
-  * Tipos de variáveis e comandos básicos | [Aqui](https://www.youtube.com/watch?v=S9uPNppGsGo&list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6)
-  * Estruturas de controle | [Aqui](https://www.youtube.com/watch?v=nJkVHusJp6E&list=PLHz_AreHm4dk_nZHmxxf_J0WRAqy5Czye) 
-  * Estruturas compostas | [Aqui](https://www.youtube.com/watch?v=0LB3FSfjvao&list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH)
+* [Curso Python, do Canal do YouTube Curso em Vídeo](https://www.youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH)
+  * [Tipos de variáveis e comandos básicos](https://www.youtube.com/watch?v=S9uPNppGsGo&list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6)
+  * [Estruturas de controle](https://www.youtube.com/watch?v=nJkVHusJp6E&list=PLHz_AreHm4dk_nZHmxxf_J0WRAqy5Czye) 
+  * [Estruturas compostas](https://www.youtube.com/watch?v=0LB3FSfjvao&list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH)
 
 # Ambientes Virtuais em Python 
 
