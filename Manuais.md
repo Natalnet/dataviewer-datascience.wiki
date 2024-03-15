@@ -1,3 +1,11 @@
+# Livros para iniciantes em Python 
+
+Livros:
+* Ensine Seus Filhos a Programar: Um Guia Amigável aos Pais Para a Programação Python
+  * Interessante para quem está começando do zero a programar e disponível na biblioteca da UFRN. 
+* Curso Intensivo de Python: Uma introdução prática e baseada em projetos à programação 
+  * Mais apropriado para que já tem um pouco de experiência em programação.  
+
 # Ambientes Virtuais em Python 
 
 Um ambiente virtual em Python é uma ferramenta que permite criar e manter ambientes Python isolados para diferentes projetos. Isso significa que você pode ter diferentes versões de pacotes e dependências instaladas em cada ambiente virtual, evitando, conflitos entre projetos.
