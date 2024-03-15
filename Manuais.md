@@ -1,10 +1,16 @@
-# Livros para iniciantes em Python 
+# Recursos para iniciantes em Python 
 
 Livros:
 * Ensine Seus Filhos a Programar: Um Guia Amigável aos Pais Para a Programação Python
   * Interessante para quem está começando do zero a programar e disponível na biblioteca da UFRN. 
 * Curso Intensivo de Python: Uma introdução prática e baseada em projetos à programação 
   * Mais apropriado para que já tem um pouco de experiência em programação.  
+
+Cursos: 
+* Curso Python, do Canal do YouTube Curso em Vídeo,
+  * Tipos de variáveis e comandos básicos | [Aqui](https://www.youtube.com/watch?v=S9uPNppGsGo&list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6)
+  * Estruturas de controle | [Aqui](https://www.youtube.com/watch?v=nJkVHusJp6E&list=PLHz_AreHm4dk_nZHmxxf_J0WRAqy5Czye) 
+  * Estruturas compostas | [Aqui](https://www.youtube.com/watch?v=0LB3FSfjvao&list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH)
 
 # Ambientes Virtuais em Python 
 
