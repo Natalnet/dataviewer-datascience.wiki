@@ -1,5 +1,51 @@
 Listagem com alguns desafios de extração de dados: 
 
+## Filtrar uma lista de um aluno em uma turma específica
+Antes de tudo, é preciso de duas bibliotecas, a sqlAlchemy e o pandas. 
+Notando que algumas partes do sqlAlchemy não funcionava apenas utilizando o "Import", foi preciso utilizar o "from" para importar algo específico da biblioteca. 
+Sendo assim, as importações necessárias foram as seguintes:
+\
+```
+import sqlalchemy
+from sqlalchemy import create_engine
+from sqlalchemy import text
+from sqlalchemy import bindparam
+import pandas as pd
+```
+\
+A biblioteca sqlalchemy precisa de uma engine para se conectar ao banco, essa engine é passada da seguinte forma: 
+\
+\
+`engine = create_engine('mysql+pymysql://usuario_do_banco:senha@localhost:porta/nomeDoBanco')`
+\
+\
+Depois, é recomendado criar uma variável para a conexão, que vai passar como atributo o conect
+\
+\
+`con = engine.connect()`
+\
+\
+A biblioteca sqlalchemy recomenda utilizar o "text" para passar as querys SQL, e é por ela que vamos fazer toda filtragem que precisamos do banco
+```
+query = text("SELECT * FROM Submission WHERE listQuestions_id = :id_list_question AND class_id = :id_class AND user_id = :id_aluno").bindparams(id_list_question = id_lista,id_class = id_classe,id_aluno = id_estudante)
+```
+\
+Observação: o "bindparams" serve para puxar as variáveis, que vamos definir na função. 
+\
+Por fim, o código fica da seguinte maneira:
+
+```
+def ler_alunos(id_estudante,id_lista,id_classe):
+    engine = create_engine('mysql+pymysql://usuario_do_banco:senha@localhost:porta/nomeDoBanco')
+    con = engine.connect()
+    query = text("SELECT * FROM Submission WHERE listQuestions_id = :id_list_question AND class_id = :id_class AND user_id = :id_aluno").bindparams(id_list_question = id_lista,id_class = id_classe,id_aluno = id_estudante)
+    questoes = pd.read_sql(query,con)
+    con.close
+    return questoes
+
+questoes = ler_alunos(id_aluno,id_list_question,id_class)
+```
+
 ## Mostrar a quantidade de questões em uma lista de uma turma de LoP
 ??
 
