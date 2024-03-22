@@ -47,13 +47,27 @@ questoes = ler_alunos(id_aluno,id_list_question,id_class)
 ```
 
 ## Mostrar a quantidade de questões em uma lista de uma turma de LoP
-??
+Uma função que utilizei bastante para as análises é a nunique()
+\
+Ela é utilizada para contar valores específicos. 
+\
+Por exemplo, se utilizarmos `questoes.nunique()`, sendo questoes o dataframe, vamos ter como retorno o número de valores diferentes dentro de cada coluna. 
+\
+Então, definindo `df = questoes` e quisermos a quantidade de questoes, basta especificar a coluna, ficando desta maneira:
+```
+df.question_id.nunique()
+```
 
 ## Considerando um estudante de uma turma em uma lista de exercício no LoP 
 Observação: use a última submissão de cada questão. 
 
 ### Mostrar a quantidade total de submissões 
-??
+Semelhante a forma que encontramos a quantidade de questões, para as submissões será da mesma maneira. 
+\
+Como filtramos uma lista de um aluno de uma turma específica, basta pegar a quantidade de 'id' no dataframe, ficando assim: 
+```
+df.id.nunique()
+```
 
 ### Mostrar existe pelo menos uma submissão 
 Observação: 0 para Não e 1 para Sim 
