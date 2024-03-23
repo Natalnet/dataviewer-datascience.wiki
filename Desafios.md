@@ -74,28 +74,85 @@ Observação: 0 para Não e 1 para Sim
 ??
 
 ### Mostrar a média de acertos de questões 
-??
+Para encontrar a média de acertos de questões, eu fiz utilizando todas as submissões, isto é, considerei todas as submissões do aluno para fazer a média de acertos. 
+\
+Para esse caso utilizei a coluna hitPercentage que tem a porcentagem de acerto por questão em casa submissão:
+```
+df.hitPercentage.mean()
+```
 
 ### Mostrar a quantidade de submissões totalmente erradas 
-??
+A quantidade de submissões totalmente erradas também vai utilizar a mesma coluna do desafio anterior.
+\ 
+Com a diferença que vamos inserir um condicional. 
+\
+Uma forma de selecionar algo específico de uma coluna que queremos utilizar, é usando a função query()
+\
+Então seguindo com esse raciocínio, o código ficou assim: 
+```
+df.query('hitPercentage == 0')
+```
 
 ### Mostrar a quantidade de submissões parcialmente corretas 
-??
-
+A quantidade de submissões parcialmente corretas foi dado da mesma forma do desafio passado, sendo a única diferença a seleção que fazemos dentro da função `query()`
+```
+parcialmente_erradas = df.query('hitPercentage > 0 and hitPercentage < 100')
+```
 ### Mostrar a quantidade de submissões completamente corretas
-??
+Aqui, utilizei também a função query() do pandas:
+```
+totalmente_certas = df.query('hitPercentage == 100')
+```
 
 ### Mostrar o tempo total gasto nas submissões 
-?? 
+O tempo total é uma coluna que pelo que entendi, está dada em segundos, do tempo gasto de cada submissão. 
+Utilizando a função `sum()` do python, podemos somar o tempo total gasto em todas as submissões:
+```
+df.timeConsuming.sum()
+```
 
 ### Mostrar a média do tempo gasto nas submissões 
-??
+A média, podemos usar a função do Pandas `mean()`:
+```
+df.timeConsuming.mean()
+```
 
 ### Mostrar o desvio padrão do tempo gasto nas submissões 
-??
+O desvio padrão é dado pela função `std()`
+```
+df.timeConsuming.std()
+```
+**Observação**
+\
+No Pandas, temos a seguinte função: `.describe()`
+\
+Com ela, temos os dados como quantidade de dados, média dos dados, desvio padrão, máximos, mínimos e assim por diante.
+
 
 ### Mostrar o percentual de questões totalmente certas da lista 
-??
-
+Para fazer o percentual de questões totalmente certas da lista, temos que ter a quantidade de questões que o aluno acertou baseando no número de questões. 
+\
+Pode acontecer do estudante ter 7 submissões corretas, mas 5 questões na lista, então para pegar apenas as maiores notas de cada questão, eu defini uma variável para os acertos:
+```
+acertos = df.nlargest(numero_de_questoes, ['hitPercentage'])
+numero_de_acertos = acertos.id.nunique()
+```
+**Observação:**
+O `nlargest` recebe como parâmetro um número, e pega daquela colunam apenas os maiores números. 
+\
+Neste caso utilizei, pois peguei anteriormente o número de questões, e coloquei para filtrar os maiores números, sendo assim, não tem risco de pegar uma questão repetida.
+\
+Depois de fazer isso, vamos fazer o mesmo para o número de questões:
+```
+numero_de_questoes = df.question_id.nunique()
+```
+Depois disso, eu criei uma função para calcular, mas pode também ser feita de maneira direta. 
+No final, meu código ficou da seguinte maneira: 
+```
+def questoes_certas_percentual(acertos,questoes):
+    percentual = ((acertos*100)/questoes)
+    return percentual
+questoes_certas_percentual(numero_de_acertos,numero_de_questoes)
+```
  
 
