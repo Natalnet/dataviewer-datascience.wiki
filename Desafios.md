@@ -154,5 +154,23 @@ def questoes_certas_percentual(acertos,questoes):
     return percentual
 questoes_certas_percentual(numero_de_acertos,numero_de_questoes)
 ```
+
+## Quantidade de submissões em um dia de uma turma 
+
+## Quantidade de submissões em um dia de um estudante 
+
+## Listas de Exercícios da Turma 
+
+### Desempenho de um aluno em uma lista 
+Análise considerando questões da lista 
+Exemplo:   
+* Nome da lista XXX, quantidade de questões certas, quantidade com acerto parcial, quantidade de questões erradas, quantidade de questões não fez  
+
+### Desempenho de um aluno em todas as listas
+Uso "Desempenho de um aluno em uma lista" como base 
  
+
+
+
+
 
