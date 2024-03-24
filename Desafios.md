@@ -167,7 +167,7 @@ Exemplo:
 * Nome da lista XXX, quantidade de questões certas, quantidade com acerto parcial, quantidade de questões erradas, quantidade de questões não fez  
 
 ### Desempenho de um aluno em todas as listas
-Uso "Desempenho de um aluno em uma lista" como base 
+Use "Desempenho de um aluno em uma lista" como base 
  
 
 
