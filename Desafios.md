@@ -166,8 +166,17 @@ Análise considerando questões da lista
 Exemplo:   
 * Nome da lista XXX, quantidade de questões certas, quantidade com acerto parcial, quantidade de questões erradas, quantidade de questões não fez  
 
-### Desempenho de um aluno em todas as listas
+### Desempenho de um aluno em cada lista 
 Use "Desempenho de um aluno em uma lista" como base 
+
+### Desempenho da turma em cada lista
+Use o desempenho de um aluno em todas as listas para realizar a soma de questões certas, soma das questões com acerto parcial, soma de questões erradas, soma das questões sem repostas 
+
+### Desempenho de um aluno em um assunto 
+
+### Desempenho de um aluno em cada assunto 
+
+### Desempenho da turma em cada assunto 
  
 
 
