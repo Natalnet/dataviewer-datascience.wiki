@@ -157,8 +157,52 @@ questoes_certas_percentual(numero_de_acertos,numero_de_questoes)
 
 ## Quantidade de submissões em um dia de uma turma 
 
-## Quantidade de submissões em um dia de um estudante 
 
+Para pegar as submissões de um dia podemos fazer de duas formas.
+A primeira é importando todos os dados para o python e depois filtrar e utilizar a biblioteca datetime para filtrar a data.
+
+
+A segunda foi como eu fiz, utilizando o comando "LIKE" no comando MySql. 
+Com esse comando posso colocar apenas uma parte da string e ele vai filtrar todas strings que tem esse texto, neste caso vamos filtrar pela data. 
+
+
+O Código ficaria assim:
+```python
+def submissoes_por_dia(id_classe,dia):
+    engine = create_engine('mysql+pymysql://root:admin@localhost:3306/lop2teste')
+    con = engine.connect()
+    query = text("SELECT id FROM lop2teste.submission where createdAt LIKE :data and class_id = :classe").bindparams(data = dia, classe = id_classe)
+    submissoes = pd.read_sql(query,con)
+    con.close
+    return submissoes
+```
+
+
+Depois de ter o dataFrame com as submissões por dia, basta ver o tamanho dele, ou apenas utilizar o .shape do pandas para ver a quantidade de linhas:
+```python
+submissao_turma_dia = submissoes_por_dia(classe,data)
+len(submissao_turma_dia)
+submissao_turma_dia.shape
+```
+
+
+## Quantidade de submissões em um dia de um estudante 
+Semelhante a pegar as submissões de um dia de uma classe, vamos utilizar também a tabela de submissões, com a diferença que vamos acrescentar o filtro por user_id também. 
+Então o código vai ficar assim:
+```python
+def submissoes_por_dia_estudante(id_classe,dia,id_user):
+    engine = create_engine('mysql+pymysql://root:admin@localhost:3306/lop2teste')
+    con = engine.connect()
+    query = text("SELECT id FROM lop2teste.submission where createdAt LIKE :data and class_id = :classe and user_id = :id_user").bindparams(data = dia, classe = id_classe,id_user = id_user)
+    submissoes = pd.read_sql(query,con)
+    con.close
+    return submissoes
+```
+E para ver a quantidade vai ser exatamente como fizemos na hora de pegar por classe, basta utilizar o comando "len"
+```python
+submissao_aluno_dia = submissoes_por_dia_estudante(classe,data,estudante)
+len(submissao_aluno_dia)
+```
 ## Listas de Exercícios da Turma 
 
 ### Desempenho de um aluno em uma lista 
