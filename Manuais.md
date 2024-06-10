@@ -39,6 +39,43 @@ Para sair do ambiente virtual, basta digitar o comando `deactivate` no prompt de
 
 Isso encerra o ambiente virtual e restaura o ambiente Python global do sistema operacional. Ambientes virtuais são úteis para isolar dependências de projetos individuais, facilitando o gerenciamento de pacotes e evitando conflitos entre diferentes projetos Python.
 
+# Abrir dumps do banco de dados
+
+**1° Passo:** Vamos baixar o MySql workbench
+* [Link para download MySql Workbench no windows](https://dev.mysql.com/downloads/installer/)
+
+
+É imporante ressaltar que na hora de clicar no download, temos que baixar a versão maior, que não seja a web; 
+
+**2° Passo:** Depois de realizar o download do instalador, vamos começar a instalação;
+
+
+**3° Passo:** Na instalação vamos baixar a versão "Full" pois já vai baixar tudo o que é necessário para realizar as operações do MySql, depois disso apertar em "Next";
+
+
+**4° Passo:** Pode ser deixado tudo no padrão que aparece e continuar apertando em "next" até chegar na configuração de senha de acesso, nessa parte você vai configurar a senha do usuário administrador do banco. (_É recomendado pelo Workbench que seja inserida uma senha forte, mas não é necessário por ser algo apenas em sua máquina e acessos locais, se fosse outro caso seria importante inserir uma senha de fato forte._)
+
+
+**5° Passo:** Depois do 4° passo podemos seguir clicando em "next", aguardando as instalações e finalizando; 
+
+
+**6° Passo:** Depois de instalado o workbench, vamos abrir ele, clicar no usuário que criamos e digitar a senha;
+
+
+**7° Passo:** Agora vamos fazer o import do banco, pelo seguinte caminho: No canto esquerdo temos a aba "Administration", nessa aba tem a funcionalidade de Data Import/Restore, vamos clicar nele;
+
+
+**8° Passo:** Depois de ser encaminhado para a página de imports, vamos clicar na funcionalidade "Import from self-Contained File";
+
+
+**9° Passo:** Depois disso indicamos o local onde está o Dump do Banco de dados e Também criamos o schema em que vai ficar o banco, nesse caso costumo colocar o nome do banco mesmo, como "lop2teste"; (As vezes não precisa criar o schema, mas é meio inconstante e dar erro quando não cria)
+
+
+**10° Passo:** Feito esses passos clicamos em "Start Import (_Essa operação pode demorar alguns minutos dependendo do tamanho do banco_).
+
+
+**Observação:** As vezes o WorkBench não atualiza os bancos, então é necessário clicar no botão de atualizar que fica em cima dos schemas na aba de schemas.
+
 
 # Outros materiais de apoio
 ## Material em Slides e Código
