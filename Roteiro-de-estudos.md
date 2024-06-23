@@ -25,6 +25,9 @@ Cursos
 Pandas 
 - [Pandas para iniciantes: Aprenda a manipular dados - Python](https://www.udemy.com/course/pandas-para-iniciantes-aprenda-a-manipular-dados-python)
 
+
+## Engenharia de dados
+* [Fundamentos de dados do Microsoft Azure](https://learn.microsoft.com/pt-br/credentials/certifications/azure-data-fundamentals/?practice-assessment-type=certification)
 # Referências 
 
 - [Documentação Oficial do Prisma](https://www.prisma.io/docs/getting-started/setup-prisma/start-from-scratch)
