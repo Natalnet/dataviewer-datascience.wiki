@@ -10,7 +10,7 @@ Esta seção apresenta as principais métricas para compreensão do desempenho d
 * Progresso por dificuldade 
 
 ### Progresso nas listas de exercícios 
-O progresso é calculado analisando a proporção de questões resolvidas por cada aluno em uma lista determinada lista. Neste sentido, o progresso da turma em uma lista de exercício vai mostrar quantos alunos fizeram totalmente a lista, quantos fizeram parcialmente e quantos não fizeram nada. 
+O progresso é calculado analisando a proporção de questões resolvidas por cada aluno em uma determinada lista. Neste sentido, o progresso da turma em uma lista de exercício vai mostrar quantos alunos fizeram totalmente a lista, quantos fizeram parcialmente e quantos não fizeram nada. 
 
 Planejamento: 
 * Criação do script de extração de dados de uma turma 
