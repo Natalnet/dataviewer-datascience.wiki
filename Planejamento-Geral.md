@@ -2,9 +2,29 @@ Listagem das metas e os progressos.
 
 # Metas 
 
+
+## Visão de Turmas 
+Esta seção apresenta as principais métricas para compreensão do desempenho da turma. Em resumo, as principais métricas estão listadas abaixo: 
+* Progresso nas listas de exercícios 
+* Progresso por assunto 
+* Progresso por dificuldade 
+
+### Progresso nas listas de exercícios 
+O progresso é calculado analisando a proporção de questões resolvidas por cada aluno em uma lista determinada lista. Neste sentido, o progresso da turma em uma lista de exercício vai mostrar quantos alunos fizeram totalmente a lista, quantos fizeram parcialmente e quantos não fizeram nada. 
+
+Planejamento: 
+* Criação do script de extração de dados de uma turma 
+  * Link para versão madura do código
+* Visualização dos dados no Dashboard de validação 
+  * Link para página de visualização: 
+* Implementação no DataViewer
+  * [Link](https://github.com/Natalnet/dataviewer-beta/issues/14) para a _Issue_ do DataViewer: 
+
+
+
 ## Predição dos estudantes com tendência a desistir da disciplina. 
 Processo de extração: 
-* Script de extração do banco de dados do LoP: 
+* Script de extração do banco de dados do LoP
 
 ## Análise das questões 
 
@@ -39,4 +59,4 @@ Analisar a distribuição de submissões diária por questões
 
 ### Desempenho 
 * Visualizar o progresso nas listas por unidade (em porcentagem de conclusão) para cada aluno e para a turma
-* Visualizar, por unidade, a contagem de estudantes que fizeram mais 70% das listas, menos de 70% e não fizeram nenhuma exercício 
+* Visualizar, por unidade, a contagem de estudantes que fizeram mais 70% das listas, menos de 70% e não fizeram nenhum exercício 
