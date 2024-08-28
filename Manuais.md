@@ -1,3 +1,8 @@
+# TCCs e Dissertações 
+
+* [Avaliação Antecipada do Risco de Desistência em Disciplinas de Programação da ECT/UFRN: uma abordagem de aprendizado de máquina supervisionado e não supervisionado](https://repositorio.ufrn.br/handle/123456789/59094) 
+* [DATAVIEWER: Ferramenta de Análise de Dados e os seus Impactos na Educação 4.0](https://drive.google.com/file/d/100Iw9kBtFx9xUHAqQ_LoQbSEVNAvu1oQ/view?usp=sharing) 
+
 # Recursos para iniciantes em Python 
 
 Livros:
