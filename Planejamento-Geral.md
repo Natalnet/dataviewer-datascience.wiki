@@ -85,3 +85,4 @@ Visualizar as questões que os estudantes demoram mais para resolver (tempo méd
 
 # Próximos passos 
 * Estudo de sistemas de recomendação de conteúdo educacional 
+* Análise de desempenho do curso. Escolher métricas em relação às disciplinas com foco em informações relevantes para o coordenador. 
