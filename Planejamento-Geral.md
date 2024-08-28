@@ -3,9 +3,11 @@ Listagem das metas e os progressos.
 # Metas 
 * Análise de desempenho de turmas 
 * Análise de desempenho de estudantes 
+* Análise de desempenho por Unidade 
 * Predição de desistência do estudante 
 * Acompanhamento da turma 
 * Acompanhamento do estudante 
+* Análise de questões 
 
 ## Análise de desempenho de turmas  
 Esta seção apresenta as principais métricas para compreensão do desempenho da turma. Em resumo, as principais métricas estão listadas abaixo: 
@@ -24,11 +26,21 @@ Planejamento:
 * Implementação no DataViewer
   * [Link](https://github.com/Natalnet/dataviewer-beta/issues/14) para a _Issue_ do DataViewer: 
 
+## Análise de desempenho por Unidade 
+Visualizar, por unidade, a contagem de estudantes que fizeram mais 70% das listas, menos de 70% e não fizeram nenhum exercício 
+
+## Análise de desempenho de estudantes 
+Visualizar o progresso nas listas por unidade (em porcentagem de conclusão) para cada aluno 
+
 ## Acompanhamento da turma 
 Esta seção apresenta métricas para acompanhar as tentativas de realização das atividades pela turma no decorrer do tempo. Este acompanhamento pode ser realizado através das submissões diárias nos exercícios das listas.  
 * Submissões diárias 
+* Tempo total das submissões diárias 
+  * Visualizar o tempo total gasto pela turma em todas as submissões em cada dia. Somar o tempo total gasto em cada submissão dos alunos de uma turma   
 
-## Predição tendência do estudante desistir da disciplina
+## Predição de desistência do estudante 
+Predição tendência do estudante desistir da disciplina
+
 Processo de extração: 
 * Link para Script de extração do banco de dados do LoP
 
@@ -42,9 +54,6 @@ Implementação da API
 
 Treinamento do modelo de clusterização com os atributos mais relevantes 
 * Link para o código 
-
-
-
 
 ## Análise das questões 
 
@@ -66,20 +75,13 @@ Esta seção apresenta as métricas em relação às questões das listas de exe
 
 ### Visualização de submissões por data e questões 
 Analisar a distribuição de submissões diária por questões 
-
 * Criar o script de extração. 
 * Gerar a visualização. 
 * Enviar para o banco de dados do DataViewer. 
 * Criar o código visualização no frontend do Sistema DataViewer. 
 
+### Visualização do tempo gasto
+Visualizar as questões que os estudantes demoram mais para resolver (tempo médio por submissão) 
 
-
-
-### Gestão de tempo para uma turma 
-* Visualizar as questões que os estudantes demoram mais para resolver (tempo médio por submissão) 
-* Visualizar os somatórios dos tempos de sessões em cada dia 
-* Visualizar o tempo total de submissões em cada dia  
-
-### Desempenho 
-* Visualizar o progresso nas listas por unidade (em porcentagem de conclusão) para cada aluno e para a turma
-* Visualizar, por unidade, a contagem de estudantes que fizeram mais 70% das listas, menos de 70% e não fizeram nenhum exercício 
+# Próximos passos 
+* Estudo de sistemas de recomendação de conteúdo educacional 
