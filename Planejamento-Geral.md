@@ -1,6 +1,7 @@
 Listagem das metas e os progressos.  
 
 # Metas 
+* Pontuação de participação 
 * Análise de desempenho de turmas 
 * Análise de desempenho de estudantes 
 * Análise de desempenho por Unidade 
@@ -8,6 +9,23 @@ Listagem das metas e os progressos.
 * Acompanhamento da turma 
 * Acompanhamento do estudante 
 * Análise de questões 
+
+## Pontuação de participação 
+Atualiza a pontuação relativa à participação do estudante. A participação do estudante em cada Unidade está organizada em duas pontuações, a presença e realização de atividades. 
+
+Exemplo de como organizar os dados: 
+```
+{ 
+ matricula: "20220004111", 
+ pres1: "1.0", 
+ ativs1: "1.0", 
+ pres2: "nan", 
+ ativs2: "nan", 
+ pres3: "nan", 
+ ativs3: "nan"
+ codigoTurma: "lop2023_1t02",
+}
+
 
 ## Análise de desempenho de turmas  
 Esta seção apresenta as principais métricas para compreensão do desempenho da turma. Em resumo, as principais métricas estão listadas abaixo: 
