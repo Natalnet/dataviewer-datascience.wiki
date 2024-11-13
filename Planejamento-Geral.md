@@ -25,7 +25,7 @@ Exemplo de como organizar os dados:
  ativs3: "nan"
  codigoTurma: "lop2023_1t02",
 }
-
+```
 
 ## Análise de desempenho de turmas  
 Esta seção apresenta as principais métricas para compreensão do desempenho da turma. Em resumo, as principais métricas estão listadas abaixo: 
