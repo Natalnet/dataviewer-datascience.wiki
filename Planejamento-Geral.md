@@ -48,7 +48,9 @@ Planejamento:
 Visualizar, por unidade, a contagem de estudantes que fizeram mais 70% das listas, menos de 70% e não fizeram nenhum exercício 
 
 ## Análise de desempenho de estudantes 
-Visualizar o progresso nas listas por unidade (em porcentagem de conclusão) para cada aluno 
+As métricas de desempenho estão relacionadas aos exercícios de programação. As principais métricas estão relacionadas ao progresso nos exercícios em relação às listas de exercícios, em relação ao assunto e em relação à dificuldade de cada exercício. 
+ 
+Visualizar o progresso nas listas por unidade (em porcentagem de conclusão) para cada aluno.  
 
 ## Acompanhamento da turma 
 Esta seção apresenta métricas para acompanhar as tentativas de realização das atividades pela turma no decorrer do tempo. Este acompanhamento pode ser realizado através das submissões diárias nos exercícios das listas.  
@@ -57,7 +59,15 @@ Esta seção apresenta métricas para acompanhar as tentativas de realização d
   * Visualizar o tempo total gasto pela turma em todas as submissões em cada dia. Somar o tempo total gasto em cada submissão dos alunos de uma turma   
 
 ## Predição de desistência do estudante 
-Predição tendência do estudante desistir da disciplina
+Predição tendência do estudante desistir da disciplina.
+
+A primeira abordagem para predição de desistência da disciplina de LoP foi realizada com métricas relacionadas a cada lista de exercício de Lógica de Programação. Entre as métricas escolhidas estão: quantidade de submissões, quantidade de questões resolvidas, acertos, média de submissões nas questões, submissões totalmente erradas, parcialmente erradas, totalmente certas, tempo gasto nas submissões, média do tempo gasto, percentual de questões certas, soma de caracteres digitados nas submissões, média de caracteres, e tem alguma submissão na lista. Destas métricas, após processo de seleção de características, as melhores métricas encontradas foram: 
+* Quantidade de submissões, 
+* Quantidade de acertos (submissões), 
+* Média se submissões por questões,  
+* Submissões totalmente certas, 
+* Percentual de questões corretas,
+* Tem submissão na lista. 
 
 Processo de extração: 
 * Link para Script de extração do banco de dados do LoP
