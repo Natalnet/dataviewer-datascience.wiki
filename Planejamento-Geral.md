@@ -73,7 +73,7 @@ Processo de extração:
 * Link para Script de extração do banco de dados do LoP
 
 Treinamento dos modelos de Predição 
-* Link para o código de testes 
+* [Link para para os testes realizados em novembro de 2024](https://github.com/CauaMedeiros/AlgoritmoPredicao).
 
 Implementação da API 
 * Link para o repositório de código da API 
